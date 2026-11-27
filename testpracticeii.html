@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document 2</title>
+</head>
+<body>
+    <p id="a"></p>
+    <p id="as"></p>
+    <p id="asm"></p>
+    <p id="asmr"></p>
+    <p id="asmrq"></p>
+    <p id="asmrqc"></p>
+</body>
+<script>
+    let score = Number(prompt("What was your score?"));
+    let outcome;
+
+    if (score >= 0 && score <= 100) {
+        if (score >= 50) {
+            outcome = "Pass";
+        }
+        else {
+            outcome =  "Fail";
+        }
+    } else {
+        outcome = "Invalid Score";
+    }
+    document.getElementById("a").innerHTML = outcome;
+
+    let i, numbers = "";
+
+    for (i = 1; i < 11; i++) {
+        if (i === 10) {
+            numbers += i;
+        } else {
+            numbers += i + ", ";
+        }
+    }
+
+    document.getElementById("as").innerHTML = numbers;
+
+    let e, eNums = "";
+
+    for (e = 1; e < 21; e++) {
+        if (e % 2 === 0) {
+            eNums += e + "<br>";
+        }
+    }
+
+    document.getElementById("asm").innerHTML = eNums;
+
+    let d = 5, cdw = "";
+
+    while (d > 0) {
+        cdw += d + "<br>";
+        d--;
+    }
+    document.getElementById("asmr").innerHTML = cdw;
+
+    let name = "";
+    let month = Number(prompt("What is the number?"));
+
+    switch(month) {
+        case 1:
+            name = "January";
+            break;
+        case 2:
+            name = "February";
+            break;
+        case 3:
+            name = "March";
+            break;
+        case 4:
+            name = "April";
+            break;
+        case 5:
+            name = "May";
+            break;
+        case 6:
+            name = "June";
+            break;
+        case 7:
+            name = "July";
+            break;
+        case 8:
+            name = "August";
+            break;
+        case 9:
+            name = "September";
+            break;
+        case 10:
+            name = "October";
+            break;
+        case 11:
+            name = "November";
+            break;
+        case 12:
+            name = "December";
+            break;
+    }
+
+    document.getElementById("asmrq").innerHTML = name;
+
+    let tryings = [4, 15, 9, 22];
+    let bigger = "";
+
+    for (let trying of tryings) {
+        if (trying >= 10) {
+            bigger += trying + "<br>";
+        }
+    }
+
+    document.getElementById("asmrqc").innerHTML = bigger;
+</script>
+</html>
