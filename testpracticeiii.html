@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document 3</title>
+</head>
+<body>
+    <p id="q"></p>
+    <p id="qw"></p>
+    <p id="qwe"></p>
+    <p id="qwer"></p>
+    <p id="qwert"></p>
+    <p id="qwerty"></p>
+</body>
+<script>
+    function hi(name, age) {
+        return `Hi ${name}. Is it true that you're ${age} years old?`;
+    }
+    let c = hi("Coachella", 53);
+    document.getElementById("q").innerHTML = c; 
+
+    let score = Number(prompt("What is your score? "));
+    function gradeChecker(score) {
+        if (score < 0 || score > 100 || Number.isNaN(score)) return "Invalid";
+        if (score >= 50) return "Pass";
+        return "Fail"
+    }
+    let store = gradeChecker(score);
+    document.getElementById("qw").innerHTML = store;
+
+    let nymber = Number(prompt("Number?"));
+    function multiplicationListed(nymber) {
+        const result = [];
+        for (let p = 1; p < 13; p++) {
+            result.push(nymber * p);
+        }
+        return result;
+    }
+
+    let horder = multiplicationListed(nymber);
+    document.getElementById("qwe").innerHTML = horder;
+
+    let word = prompt("word? ");
+    function reverser(word) {
+        let results =  "";
+        for (let l = word.length - 1; l >= 0; l--) {
+            results += word[l];
+        }
+        return results;
+    }
+    let fisherman = reverser(word);
+    document.getElementById("qwer").innerHTML =  fisherman;
+
+    let level = prompt("word? ");
+    function vowelFinder(level) {
+        const vowels = ["a", "e", "i", "o", "u"];
+        const lower = level.toLowerCase();
+        let finder = 0;
+        for (let v = 0; v < level.length; v++) {
+            if (vowels.includes(lower[v])) finder++;
+        }
+        return finder;
+    }
+    let vowelKeeper = vowelFinder(level);
+    document.getElementById("qwert").innerHTML = vowelKeeper;
+
+    function totaller(numbers) {
+        let total = 0;
+        for (let o = 0; o < numbers.length; o++) {
+            total += numbers[o];
+        }
+        return total;
+    }
+    let laptop = totaller([12, 23, 34, 45]);
+    document.getElementById("qwerty").innerHTML = laptop;
+</script>
+</html>
