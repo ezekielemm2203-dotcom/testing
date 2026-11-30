@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="h"></p>
+</body>
+<script>
+    let score = [40, 50, 60, 70, 80];
+    let hel = "";
+    function checkGrade(score) {
+        for (let s = 0; s < score.length; s++) {
+            if (score[s] >= 70) {
+                hel += "A<br>";
+            }
+            else if (score[s] >= 60) {
+                hel += "B<br>";
+            }
+            else if (score[s] >= 50) {
+                hel += "C<br>";
+            }
+            else {
+                hel += "F<br>";
+            }
+        }
+        return hel
+    }
+    document.getElementById("h").innerHTML = checkGrade(score);
+</script>
+</html>
